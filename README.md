@@ -187,5 +187,3 @@ classDiagram
   Manual ..> Logger : uses
   About ..> Logger : uses
 ```
-
-
